@@ -4,5 +4,7 @@ pandas
 scikit-learn
 joblib
 opencv-python-headless
+Pillow
+
 
 
