@@ -1,9 +1,8 @@
 streamlit
-tensorflow==2.15.0
 numpy
+pandas
 scikit-learn
-pillow
 joblib
-
+opencv-python-headless
 
 
